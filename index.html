@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Magic ball</title>
+    <link rel="stylesheet" href="number_game.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="number_game.js" defer></script>
+</head>
+<body class="row">
+    <div class="row offset-sm-3 col-sm-6 main">
+        <div class = "row text-center labels">
+            <p class = "col-sm-5">User</p>
+            <div class="col-sm-2 scoreboard">
+                <p>0</p><p>:</p><p>0</p>
+            </div>
+            <p class = "col-sm-5">Computer</p>
+        </div>
+        <div class = "row text-center balls">
+            <div class="col-sm-5 ball_1">
+                <img src="ball1.jpg" alt="" class="ball">
+                <p>3</p>
+            </div>
+            <div class="offset-sm-2 col-sm-5 ball_2">
+                <img src="ball2.jpg" alt="" class="ball">
+                <p>5</p>
+            </div>
+        </div>
+        <div class = "text-center result">
+            <p>Computer is better*radiculous*</p>
+        </div>
+        <div class = "row buttons">
+            <div class = "offset-sm-3 col-sm-6">
+                <button id="play_btn">
+                    <span>Play</span>
+                </button>
+                <button id="reset_btn">
+                   <span>Reset</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
